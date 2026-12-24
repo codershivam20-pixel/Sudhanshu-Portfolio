@@ -78,6 +78,25 @@ export function Projects({ onSelectProject }: ProjectsProps) {
                   {project.description}
                 </p>
 
+                {project.showHighlightsOnCard && project.highlights.length > 0 && (
+                  <ul
+                    aria-label={`${project.title} key features`}
+                    className="mt-4 grid grid-cols-1 gap-x-4 gap-y-1.5 text-xs leading-relaxed text-slate-300 sm:grid-cols-2"
+                  >
+                    {project.highlights.map((feature) => (
+                      <li key={feature} className="flex items-start gap-2">
+                        <span
+                          aria-hidden="true"
+                          className="mt-0.5 text-violet-400"
+                        >
+                          ·
+                        </span>
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+
                 <p className="mt-3 text-xs leading-relaxed text-slate-400">
                   {project.credit}
                 </p>
@@ -93,7 +112,7 @@ export function Projects({ onSelectProject }: ProjectsProps) {
                     rel="noopener noreferrer"
                     className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-violet-600 to-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-[filter,transform] duration-200 hover:brightness-110 active:scale-[0.98] whitespace-nowrap shrink-0"
                   >
-                    <span>View Live Project</span>
+                    <span>{project.ctaLabel ?? 'View Live Project'}</span>
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
 

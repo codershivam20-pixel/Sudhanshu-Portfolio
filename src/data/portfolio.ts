@@ -12,6 +12,8 @@ export interface ProjectItem {
   imageSrc: string;
   imageAlt: string;
   accentGradient: string;
+  ctaLabel?: string;
+  showHighlightsOnCard?: boolean;
 }
 
 export interface SkillItem {
@@ -87,6 +89,33 @@ export const projectsData: ProjectItem[] = [
     imageAlt:
       'Layered dark obsidian glass note panes connected by subtle violet and blue light threads representing SP NoteGenius',
     accentGradient: 'from-blue-600/25 via-indigo-500/15 to-purple-500/20',
+  },
+  {
+    id: 'terra-stone',
+    title: 'TERRA STONE',
+    subtitle: 'Premium Business Website',
+    description:
+      'TERRA STONE is a premium tiles, marble and architectural surfaces showroom website concept, designed to showcase luxury materials and interior surfaces through an elegant digital experience.',
+    highlights: [
+      'Premium, modern UI/UX design',
+      '14 unique product designs',
+      'Material View and Room View',
+      'Product catalogue with category filters',
+      'Product search functionality',
+      'Individual product detail pages',
+      'WhatsApp enquiry integration',
+      'Responsive mobile and desktop design',
+    ],
+    liveUrl: 'https://terra-stone-website-a3kl.vercel.app/',
+    displayUrl: 'terra-stone-website-a3kl.vercel.app',
+    credit: 'Self-initiated concept project.',
+    verifiedTags: ['Premium Business Website', 'Concept Project', 'Vercel'],
+    imageSrc: '/src/assets/images/project_terra_stone_1798117208890.jpg',
+    imageAlt:
+      'Architectural stone showroom featuring veined Italian marble slabs, honed travertine tiles, and dark charcoal slate surfaces',
+    accentGradient: 'from-indigo-600/25 via-slate-800/40 to-violet-600/20',
+    ctaLabel: 'Live Demo',
+    showHighlightsOnCard: true,
   },
 ];
 

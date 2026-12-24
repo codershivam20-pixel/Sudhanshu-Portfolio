@@ -133,7 +133,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-violet-600 to-blue-600 px-5 py-2 text-sm font-semibold text-white transition-[filter] duration-200 hover:brightness-110 whitespace-nowrap shrink-0"
               >
-                <span>View Live Project</span>
+                <span>{project.ctaLabel ?? 'View Live Project'}</span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </div>
